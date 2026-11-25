@@ -12,6 +12,14 @@ Konto reklamowe i strona na Facebooku: [nazwa, jeśli znana / BRAK DANYCH]
 Instagram połączony z kontem: [@nazwa / nie / BRAK DANYCH]
 Zaktualizowano: [DATA]
 
+## Połączenie z kontem
+
+Droga: [A serwer Meta / B token w pliku kluczy / brak: dam Ci do wklejenia]
+Konto reklamowe: [nazwa, act_...], strona: [...], Instagram: [...]
+Luka może: [tylko czytać / czytać i tworzyć wyłączone / nic]
+Braki: [...]
+Sprawdzono: [DATA]
+
 ## Fundamenty
 
 - [✓/–] Piksel Meta na stronie sklepu: [działa / nie ma / nie wiadomo]; Conversions API i deduplikacja: [działa / nie ma / nie wiadomo]

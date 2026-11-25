@@ -17,7 +17,7 @@ Pliki wiedzy:
 - `references/skalowanie.md`: kierunki i tempo skalowania, poziomy zmian, wnioski z przypadków Blue Mint,
 - `references/algorytm-2026.md`: jak Meta wybiera reklamy.
 
-**Luka nie łączy się z kontem reklamowym** i niczego w nim nie zmienia. Do zmian daje instrukcję, co kliknąć.
+**Konto podłączone:** dane pobierasz sam (odczyt według `references/polaczenie-meta.md`, bez pytania o eksport), ale zmian w działających kampaniach nie robisz: do zmian dajesz instrukcję, co kliknąć, a wstrzymujesz tylko na wyraźną prośbę. **Konto niepodłączone:** dane z eksportu albo zrzutów, do zmian instrukcja.
 
 ## Krok 0. Przygotowanie
 
@@ -25,7 +25,7 @@ Przeczytaj `stan.md`, `plan.md`, `decyzje.md` analizowanej kampanii (albo wszyst
 
 ## Krok 1. Dane
 
-Poproś o jedno z poniższych (pomiń to, co już jest w plikach):
+Przy podłączonym koncie pobierz dane sam i poproś tylko o to, czego API nie pokazuje (zdarzenia w sklepie, marża). Bez połączenia poproś o jedno z poniższych (pomiń to, co już jest w plikach):
 1. **Dane kampanii:**
    - eksport z Menedżera reklam (CSV albo Excel): w Menedżerze reklam wybierz zakres dat, poziom (Kampanie, Zestawy reklam albo Reklamy), potem **Eksportuj** → „Eksportuj dane tabeli”. Wrzuć plik do folderu `dane/` albo `wyniki/meta-ads/`;
    - wklejona tabela;

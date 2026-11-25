@@ -1,5 +1,10 @@
 # Co nowego w asystencie
 
+## 0.1.11
+- **maszynareklam** (nowość): warsztat maszyny reklam na Facebooka i Instagrama. Napisz: maszynareklam. Asystent sam sprawdzi, na którym etapie jesteś: gotowość, dziennik warsztatu, generator grafik OpenAI, strategia na 30 dni, podłączenie konta reklamowego.
+- **meta** (zmiana): Twój ekspert Meta Ads zna najlepsze praktyki reklam 2026 i robi grafiki do reklam. Po podłączeniu konta sam czyta wyniki i tworzy kampanie jako wyłączone, zawsze po Twoim OK. Włączasz zawsze Ty.
+- Klucze i tokeny trzymasz w pliku poza folderem sklepu. Nigdy nie wklejaj ich do rozmowy.
+
 ## 0.1.10
 - **socialmedia** (zmiana): jedno polecenie na cały proces. Napisz: socialmedia. Asystent sam sprawdzi, na którym etapie jesteś, i poprowadzi Cię dalej.
 - **socialmedia, Ruch 05** (nowość): podłączenie Zernio i pierwszy odczyt kanałów: obserwujący, wyniki postów, pory publikacji i szkice.

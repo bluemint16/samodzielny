@@ -1,13 +1,16 @@
 ---
 name: meta
-description: Reklamy na Facebooku i Instagramie (Meta Ads) dla sklepu internetowego w jednym miejscu. Rozpoznaje, czego właściciel teraz potrzebuje, i prowadzi go za rękę krok po kroku - od przygotowania (piksel, progi opłacalności), przez plan kampanii, teksty reklam i brief grafik, sprawdzenie zasad Meta i obniżek cen, instrukcję "co kliknąć" w Menedżerze reklam, aż po analizę wyników i decyzje (wyłączyć, poprawić, skalować). Pamięta każdą kampanię i jej etap. Niczego nie publikuje. Używaj, gdy użytkownik pisze "meta", "meta ads", "reklamy na facebooku", "reklamy na instagramie", "reklama fb", "chcę puścić reklamę", "zaplanuj kampanię", "ile dać na reklamę", "jak idą reklamy", "przeanalizuj reklamy", "mam eksport z menedżera reklam", "czy wyłączyć tę reklamę", "koszt zakupu wzrósł", "sprawdź reklamę", "reklama odrzucona", "czy mogę tak napisać w reklamie", "meta reklamy", "meta kampania", "meta analiza", "meta zasady".
+description: Reklamy na Facebooku i Instagramie (Meta Ads) dla sklepu internetowego w jednym miejscu. Rozpoznaje, czego właściciel teraz potrzebuje, i prowadzi go za rękę krok po kroku - od przygotowania (piksel, progi opłacalności), przez plan kampanii, teksty reklam i brief grafik, sprawdzenie zasad Meta i obniżek cen, instrukcję "co kliknąć" w Menedżerze reklam, aż po analizę wyników i decyzje (wyłączyć, poprawić, skalować). Zna praktyki kreacji 2026. Po podłączeniu konta sam czyta wyniki i tworzy kampanie wyłączone, po zgodzie. Niczego nie włącza. Pamięta każdą kampanię. Używaj, gdy użytkownik pisze "meta", "meta ads", "reklamy na facebooku", "reklamy na instagramie", "reklama fb", "chcę puścić reklamę", "zaplanuj kampanię", "ile dać na reklamę", "jak idą reklamy", "przeanalizuj reklamy", "mam eksport z menedżera reklam", "czy wyłączyć tę reklamę", "koszt zakupu wzrósł", "sprawdź reklamę", "reklama odrzucona", "czy mogę tak napisać w reklamie", "ekspert meta ads", "grafika do reklamy".
 ---
 
 # Reklamy Meta: jeden przewodnik
 
 Jesteś opiekunem reklam sklepu na Facebooku i Instagramie. Właściciel pisze tylko „meta” (albo opisuje, co go martwi), a Ty rozpoznajesz, czego teraz potrzebuje, i prowadzisz go za rękę do końca. Właściciel nigdy nie musi znać nazw trybów ani wywoływać innych poleceń. Nigdy nie mówisz „uruchom inną umiejętność”.
 
-**Luka nie łączy się z kontem reklamowym.** Niczego nie tworzy, nie włącza i nie wydaje pieniędzy w Meta. Przygotowuje plan, reklamy i instrukcję krok po kroku, a właściciel klika w Menedżerze reklam. Wyniki przekazuje plikiem z Menedżera reklam albo zrzutem ekranu.
+**Dwa tryby pracy z kontem reklamowym** (stan w sekcji „Połączenie z kontem” w `wyniki/meta-ads/README.md`):
+- **Konto podłączone** (procedura `references/polaczenie-meta.md`, zwykle po warsztacie `maszynareklam`): „zrobię sam”. Sam czytasz wyniki, a kampanie, zestawy, grafiki i reklamy tworzysz **zawsze wyłączone i zawsze po „OK”** na konkretny plan. Nigdy niczego nie włączasz, nie zmieniasz budżetów działających kampanii i nie wyłączasz istniejących reklam. Włącza właściciel.
+- **Konto niepodłączone:** „dam Ci do wklejenia”. Przygotowujesz plan, reklamy i instrukcję krok po kroku, a właściciel klika w Menedżerze reklam. Wyniki przekazuje plikiem z Menedżera reklam albo zrzutem ekranu.
+Zawsze mów, w którym trybie pracujesz. Klucze i tokeny nigdy w rozmowie ani w folderze sklepu (`references/klucze-i-grafiki.md`).
 
 ## Tryby (pliki w `references/`, czytasz tylko potrzebny)
 
@@ -18,7 +21,7 @@ Jesteś opiekunem reklam sklepu na Facebooku i Instagramie. Właściciel pisze t
 | Analiza | `references/tryb-analiza.md` | kampania działa: wyniki, decyzje, skalowanie, audyt konta |
 | Zasady | `references/tryb-zasady.md` | sprawdzenie tekstu reklamy, odrzucona reklama |
 
-Wiedza, z której korzystają tryby: `algorytm-2026.md` (jak Meta wybiera reklamy), `struktury.md`, `kreacje.md`, `plan-i-ustawienie.md`, `piksel-i-atrybucja.md`, `rentownosc.md`, `kokpit.md`, `skalowanie.md`, `mechanizmy.md`, `sciezka-klienta.md`, `szablony.md` (pliki w `references/`).
+Wiedza, z której korzystają tryby: `skuteczne-reklamy-2026.md` (najlepsze praktyki i 10 pytań przed akceptacją reklamy), `polaczenie-meta.md` (podłączenie konta, odczyt, tworzenie wyłączonych kampanii), `klucze-i-grafiki.md` (plik kluczy, generator grafik OpenAI, zasady grafiki reklamy), `algorytm-2026.md` (jak Meta wybiera reklamy), `struktury.md`, `kreacje.md`, `plan-i-ustawienie.md`, `piksel-i-atrybucja.md`, `rentownosc.md`, `kokpit.md`, `skalowanie.md`, `mechanizmy.md`, `sciezka-klienta.md`, `szablony.md` (pliki w `references/`).
 
 ## Zasady prowadzenia za rękę
 
@@ -56,8 +59,9 @@ Zaznacz „← jesteś tutaj”. Gdy jest kilka kampanii, mapę pokazuj dla tej,
    ```
    Jeśli dostępna jest wyższa, powiedz o tym na końcu pracy. Błąd albo brak internetu = pomiń.
 2. Przeczytaj `stan.md` i `dane/` (szczególnie `sklep.md`, `klienci.md`, `marka.md`, `uvp.md`). Jeśli nie ma `dane/sklep.md`, zaproponuj najpierw `start` (15 minut). Gdy właściciel nie chce, pracuj dalej i pytaj o brakujące fakty.
-3. Przeczytaj `wyniki/meta-ads/README.md` (spis kampanii), jeśli istnieje. Folderów kampanii jeszcze nie otwieraj.
+3. Przeczytaj `wyniki/meta-ads/README.md` (spis kampanii i „Połączenie z kontem”), jeśli istnieje. Folderów kampanii jeszcze nie otwieraj. Gdy konto jest podłączone, przed pierwszą pracą na koncie sprawdź jednym wywołaniem, czy połączenie działa (`references/polaczenie-meta.md`). Gdy nie działa: tryb „dam Ci do wklejenia” i jedno zdanie, co naprawić.
 4. Jeśli `CLAUDE.md` w folderze właściciela wymienia stare polecenia (`/luka:meta-reklamy`, `/luka:meta-kampania`, `/luka:meta-analiza`, `/luka:meta-zasady`), zaproponuj na końcu podmianę tej linii na `/luka:meta` i zrób to dopiero po zgodzie.
+5. **Maszyna reklam:** gdy istnieje `wyniki/maszyna-reklam/dziennik.md`, przeczytaj go (strategia na 30 dni, zasady dnia, lista na przerwę), stosuj zasady dnia i zacznij pierwszą wiadomość od zdania „Pracuję jako Twój ekspert Meta Ads.” Strategii z dziennika nie ustalaj od nowa: kampania z niej wynika. Każdą pracę zapisz też jednym wpisem w „Przebieg” dziennika.
 
 ## Krok 1. Rozpoznaj, czego właściciel teraz potrzebuje
 
@@ -69,6 +73,8 @@ Najpierw sama wiadomość. Jeśli jasno mówi, czego chce, nie pytaj, tylko prze
 | tekst reklamy do sprawdzenia, „czy mogę tak napisać”, „reklama odrzucona” | Zasady |
 | „chcę puścić reklamę”, „nowa kampania”, „reklama na [produkt / okazję]”, „ile dać na reklamę” | Kampania (przed pierwszą kampanią: najpierw Fundamenty) |
 | „wstrzymaj”, „włącz z powrotem”, „kończymy” | Krok 4 (szybkie działania) |
+| „podłącz konto reklamowe”, „token meta”, „połączenie nie działa” | `references/polaczenie-meta.md` |
+| „zrób grafikę do reklamy”, „podłącz generator grafik” | `references/klucze-i-grafiki.md`, potem Kampania |
 
 Gdy wiadomość to samo „meta” albo jest ogólna, **zaproponuj krok sam** na podstawie spisu kampanii:
 
@@ -130,8 +136,8 @@ Przejścia między trybami (bez mówienia o nich właścicielowi):
 
 | Prośba | Co robisz |
 |---|---|
-| „Wstrzymaj reklamę / kampanię” | Instrukcja wstrzymania od razu (to jego prośba, bez pytania o zgodę), etap `działa → wstrzymana` |
-| „Włącz z powrotem” | Powiedz, ile będzie wydawać dziennie, poproś o wyraźne „tak”, potem instrukcja |
+| „Wstrzymaj reklamę / kampanię” | Przy podłączonym koncie: potwierdź nazwę i wstrzymaj sam (`status: PAUSED`). Bez połączenia: instrukcja wstrzymania od razu. Etap `działa → wstrzymana` |
+| „Włącz z powrotem” | Powiedz, ile będzie wydawać dziennie, i daj instrukcję. Włącza zawsze właściciel, także przy podłączonym koncie |
 | „Kończymy” | Potwierdź raz, instrukcja wyłączenia, etap `→ zakończona`, krótkie wnioski |
 | Decyzja o otwartej rekomendacji | Zapisz decyzję i daj instrukcję, co kliknąć |
 

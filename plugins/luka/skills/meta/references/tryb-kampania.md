@@ -4,12 +4,14 @@
 
 Właściciel mówi „chcę więcej sprzedaży z Instagrama”. Nie musi wiedzieć, czym jest cel kampanii, zestaw reklam ani piksel, i nie wybiera ich sam. Opowiada o sklepie, a Ty robisz resztę i tłumaczysz ją jego słowami.
 
-**Luka nie łączy się z kontem reklamowym.** Efektem jest plan i instrukcja „co kliknąć”, a kampanię tworzy i włącza właściciel. Wszystko zapisujesz w folderze kampanii `wyniki/meta-ads/kampanie/<nazwa>/` (pliki według `references/szablony.md`).
+**Konto podłączone** (sekcja „Połączenie z kontem” w spisie): po zgodzie na plan tworzysz kampanię na koncie sam, **wyłączoną**, według `references/polaczenie-meta.md`, a włącza ją właściciel. **Konto niepodłączone:** efektem jest plan i instrukcja „co kliknąć”, a kampanię tworzy i włącza właściciel. Wszystko zapisujesz w folderze kampanii `wyniki/meta-ads/kampanie/<nazwa>/` (pliki według `references/szablony.md`).
 
 Pliki wiedzy:
 - `references/plan-i-ustawienie.md`: słownik, za co płacimy, budżet, limity tekstu, plan, instrukcja do Menedżera reklam,
 - `references/struktury.md`: struktury kampanii (dwie szkoły, dobór do budżetu),
 - `references/kreacje.md`: budowa reklamy, komplet 5 typów wg poziomów świadomości, wariacja a nowy koncept, formaty, testy,
+- `references/skuteczne-reklamy-2026.md`: najlepsze praktyki 2026 i 10 pytań przed akceptacją reklamy,
+- `references/klucze-i-grafiki.md`: generator grafik i zasady grafiki reklamy (4:5, hasło do 6 słów, produkt z prawdziwego zdjęcia),
 - `references/algorytm-2026.md`: jak Meta wybiera reklamy,
 - `references/rentownosc.md` i `piksel-i-atrybucja.md`: progi rentowności i sprawdzenie piksela.
 
@@ -94,9 +96,9 @@ Przed startem oceń każdą reklamę oczami odbiorcy: czy zatrzyma kciuk, czy m�
 Pokaż krótki plan w 9 częściach (szablon w pliku referencyjnym): cel, odbiorcy, budżet, terminy, strona docelowa, co liczymy, reklamy, plan testu, **czego nie wiemy** (ta sekcja nigdy nie jest pusta tylko dlatego, że lepiej wygląda).
 
 1. **Zgoda na plan.** Właściciel akceptuje plan. Zmiana planu = ponowna akceptacja. Zapisz `plan.md`, wpis w `decyzje.md`, etap `reklamy` albo `ustawienie`.
-2. **Reklamy.** Według `references/kreacje.md`: komplet naprawdę różnych konceptów (5 typów wg poziomów świadomości, ile ich zależy od budżetu), każdy zbudowany jako haczyk → kąt → mechanizm → dowód → efekt → wezwanie, w formatach 4:5 i 9:16. Teksty w tonie z `dane/marka.md`, z UVP z `dane/uvp.md`. Dla każdej reklamy brief (szablon na końcu `kreacje.md`), także instrukcja nagrania wideo telefonem, jeśli właściciel nagrywa sam. Po sprawdzeniu zasad (`references/tryb-zasady.md`) i akceptacji właściciela etap `ustawienie`.
-3. **Instrukcja ustawienia.** Krok po kroku do Menedżera reklam według listy w pliku referencyjnym. Kampania powstaje **wyłączona** albo z datą startu w przyszłości, żeby Meta mogła sprawdzić reklamy, zanim cokolwiek wyda.
-4. **Zgoda na start.** Osobna, wyraźna decyzja właściciela: włącza kampanię sam. Przypomnij: „Od tej chwili kampania wydaje prawdziwe pieniądze, najwyżej [kwota], i sama się zatrzyma [data]. Wstrzymasz ją jednym przełącznikiem w każdej chwili.”
+2. **Reklamy.** Według `references/kreacje.md`: komplet naprawdę różnych konceptów (5 typów wg poziomów świadomości, ile ich zależy od budżetu), każdy zbudowany jako haczyk → kąt → mechanizm → dowód → efekt → wezwanie, w formatach 4:5 i 9:16. Teksty w tonie z `dane/marka.md` (także sekcja „Style pisania”), z UVP z `dane/uvp.md`, przy elastycznych tekstach do 5 wariantów tekstu głównego i nagłówka różniących się kątem. Każdą reklamę sprawdź 10 pytaniami z `references/skuteczne-reklamy-2026.md`. Grafiki: gdy działa generator, robisz je sam według `references/klucze-i-grafiki.md`, dokładnie w liczbie z planu. Dla każdej reklamy brief (szablon na końcu `kreacje.md`), także instrukcja nagrania wideo telefonem, jeśli właściciel nagrywa sam. Po sprawdzeniu zasad (`references/tryb-zasady.md`) i akceptacji właściciela etap `ustawienie`.
+3. **Ustawienie.** Konto podłączone: pokaż listę obiektów do utworzenia (kampania, zestaw, reklamy, budżet dzienny, daty), poproś o „OK” i utwórz je **wyłączone** według `references/polaczenie-meta.md`, z odczytem kontrolnym i podglądem. Konto niepodłączone: instrukcja krok po kroku do Menedżera reklam według listy w pliku referencyjnym. W obu przypadkach kampania powstaje **wyłączona** albo z datą startu w przyszłości, żeby Meta mogła sprawdzić reklamy, zanim cokolwiek wyda.
+4. **Zgoda na start.** Osobna, wyraźna decyzja właściciela: włącza kampanię sam w Menedżerze reklam, także przy podłączonym koncie. Przypomnij: „Od tej chwili kampania wydaje prawdziwe pieniądze, najwyżej [kwota], i sama się zatrzyma [data]. Wstrzymasz ją jednym przełącznikiem w każdej chwili.”
 5. Gdy właściciel potwierdzi, że reklamy są zaakceptowane i włączone: etap `działa`. Gdy któraś jest odrzucona: tryb Zasady (`references/tryb-zasady.md`) z treścią odrzucenia.
 
 ## Etap 6. Zatrzymanie jest zawsze proste
@@ -110,5 +112,5 @@ Pierwsze wyniki oceniaj tym, na co budżet mógł odpowiedzieć: czy reklamy prz
 Na końcu: co się zmieniło, co działa, co marnuje pieniądze, jeden następny krok do akceptacji. Zakończ według `SKILL.md` (zapis zmian i jeden następny krok).
 
 ---
-Na podstawie umiejętności `launch-meta-ad-campaign` (goose-skills) i `meta-ads-campaign-builder` (gooseworks-skills) z projektu GooseWorks, licencja MIT. Przepisane po polsku, bez łączenia z kontem reklamowym. Szczegóły: `THIRD-PARTY-NOTICES.md` w katalogu pluginu.
+Na podstawie umiejętności `launch-meta-ad-campaign` (goose-skills) i `meta-ads-campaign-builder` (gooseworks-skills) z projektu GooseWorks, licencja MIT. Przepisane po polsku. Praca na koncie reklamowym dodana przez Blue Mint (tylko obiekty wyłączone, włącza właściciel). Szczegóły: `THIRD-PARTY-NOTICES.md` w katalogu pluginu.
 Wiedza o Meta Ads 2026: materiały Blue Mint (przewodnik Meta Ads 2026 oraz e-book Patryka Kamelskiego), streszczone w plikach `references/`.

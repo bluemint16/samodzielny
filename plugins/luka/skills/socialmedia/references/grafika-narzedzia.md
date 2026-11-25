@@ -2,7 +2,7 @@
 
 ## Sprawdzenie narzędzi
 
-Nigdy nie pokazuj wartości kluczy.
+Nigdy nie pokazuj wartości kluczy. Klucze mogą być w pliku `~/.luka/klucze.env`: wczytaj go poleceniem z `${CLAUDE_PLUGIN_ROOT}/skills/meta/references/klucze-i-grafiki.md` przed sprawdzeniem i każdym wywołaniem API.
 
 ```bash
 for K in GEMINI_API_KEY GOOGLE_API_KEY OPENAI_API_KEY ZERNIO_API_KEY; do eval "V=\${$K}"; [ -n "$V" ] && echo "$K: ustawiony" || echo "$K: brak"; done; unset V
