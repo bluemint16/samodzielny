@@ -58,7 +58,7 @@ Zaznacz „← jesteś tutaj”. Gdy jest kilka kampanii, mapę pokazuj dla tej,
    curl -fsS --max-time 5 "{{BASE_URL}}/version.json"
    ```
    Jeśli dostępna jest wyższa, powiedz o tym na końcu pracy. Błąd albo brak internetu = pomiń.
-2. Przeczytaj `stan.md` i `dane/` (szczególnie `sklep.md`, `klienci.md`, `marka.md`, `uvp.md`). Jeśli nie ma `dane/sklep.md`, zaproponuj najpierw `start` (15 minut). Gdy właściciel nie chce, pracuj dalej i pytaj o brakujące fakty.
+2. Przeczytaj `stan.md` i `dane/` (szczególnie `sklep.md`, `klienci.md`, `marka.md`, `uvp.md`, `rentownosc.md`). Jeśli nie ma `dane/sklep.md`, zaproponuj najpierw `start` (15 minut). Gdy właściciel nie chce, pracuj dalej i pytaj o brakujące fakty.
 3. Przeczytaj `wyniki/meta-ads/README.md` (spis kampanii i „Połączenie z kontem”), jeśli istnieje. Folderów kampanii jeszcze nie otwieraj. Gdy konto jest podłączone, przed pierwszą pracą na koncie sprawdź jednym wywołaniem, czy połączenie działa (`references/polaczenie-meta.md`). Gdy nie działa: tryb „dam Ci do wklejenia” i jedno zdanie, co naprawić.
 4. Jeśli `CLAUDE.md` w folderze właściciela wymienia stare polecenia (`/luka:meta-reklamy`, `/luka:meta-kampania`, `/luka:meta-analiza`, `/luka:meta-zasady`), zaproponuj na końcu podmianę tej linii na `/luka:meta` i zrób to dopiero po zgodzie.
 5. **Maszyna reklam:** gdy istnieje `wyniki/maszyna-reklam/dziennik.md`, przeczytaj go (strategia na 30 dni, zasady dnia, lista na przerwę), stosuj zasady dnia i zacznij pierwszą wiadomość od zdania „Pracuję jako Twój ekspert Meta Ads.” Strategii z dziennika nie ustalaj od nowa: kampania z niej wynika. Każdą pracę zapisz też jednym wpisem w „Przebieg” dziennika.
@@ -116,7 +116,7 @@ Czytaj tylko to, czego potrzebuje ta kampania: `stan.md` zawsze, `plan.md` przy 
 Cztery rzeczy, każda jako osobny krok z instrukcją i „zrobione?”. Brak to zadanie, nie powód do rezygnacji. Gdy właściciel się spieszy, ustal, co musi być przed startem (1 i 2 przy kampanii sprzedażowej), a resztę dopisz jako zadanie w spisie.
 
 1. **Piksel liczy zakupy poprawnie.** Test 1 z `references/piksel-i-atrybucja.md` (wartość, waluta PLN, brak zdublowanych zakupów). Wiele platform sklepowych ma gotową integrację z Meta.
-2. **Ile możesz zapłacić za klienta.** Max CPA i BE ROAS według `references/rentownosc.md` albo kalkulator.blue-mint.pl. Najpierw sprawdź `dane/` i `wyniki/black-week/2_oferta.md`. Wynik powiedz po ludzku: „Na jednym zamówieniu możesz wydać na reklamę najwyżej 38 zł, żeby wyjść na zero.”
+2. **Ile możesz zapłacić za klienta.** Max CPA i BE ROAS według `references/rentownosc.md` albo kalkulator.blue-mint.pl. Najpierw sprawdź `dane/rentownosc.md` (progi policzone w umiejętności `rentownosc` z prawdziwego kwartału), `dane/` i `wyniki/black-week/2_oferta.md`. Gdy nie ma żadnych liczb o marży i kosztach zamówienia, zaproponuj najpierw `rentownosc`. Wynik powiedz po ludzku: „Na jednym zamówieniu możesz wydać na reklamę najwyżej 38 zł, żeby wyjść na zero.”
 3. **Profil na Instagramie i Facebooku wygląda na żywy** (klienci sprawdzają go przed zakupem). Gdy jest porzucony: 3–6 świeżych postów przed startem.
 4. **Lista kupujących do wykluczenia** (lista klientów ze sklepu albo kupujący z piksela z 30–180 dni), żeby nie płacić za reklamy dla osób, które już kupiły.
 

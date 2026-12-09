@@ -28,6 +28,7 @@ Co umiem:
 - meta: Twój ekspert Meta Ads: reklamy na Facebooku i Instagramie krok po kroku (przygotowanie, plan, reklamy i grafiki, ustawienie, wyniki, zasady); po podłączeniu konta sam czyta wyniki i tworzy wyłączone kampanie
 - maszynareklam: warsztat maszyny reklam (gotowość, dziennik, generator grafik, strategia na 30 dni, podłączenie konta reklamowego)
 - socialmedia: maszyna social media budowana ruch po ruchu (radar tematów, brief ze słów klientów, wersje posta, Twoje style pisania, paczka postów, podłączenie Zernio, odczyt kanałów i grafika w szkicu posta)
+- rentowność: liczymy razem, ile naprawdę zarabia Twój sklep (kwartał po miesiącach, od przychodu netto do zysku, MER, POAS, Max CPA, LTV) i robię z tego arkusz Excel; dane zostają na Twoim komputerze
 - black week: plan promocji na Black Week, Black Friday i Cyber Monday
 - seo: audyt, frazy, opisy kart i kategorii, widoczność w AI, przegląd Search Console
 - aktualizuj: pobieram najnowszą wersję

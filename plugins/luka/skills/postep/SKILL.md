@@ -37,6 +37,7 @@ Zapamiętaj zainstalowaną wersję do raportu. Jeśli dostępna jest wyższa, do
 | Reklamy Meta | `wyniki/meta-ads/README.md` | liczba kampanii i ich etapy |
 | Maszyna reklam | `wyniki/maszyna-reklam/dziennik.md` | gotowe etapy (dziennik, strategia, konto), otwarte punkty listy na przerwę |
 | Social media | `wyniki/social-media/README.md` | gotowe ruchy (tabela „Ruchy”) |
+| Rentowność | foldery kwartałów w `wyniki/rentownosc/` | policzone kwartały (z arkuszem `.xlsx`), kwartał w trakcie (sam `dane.json`) |
 
 3. Policz w plikach `dane/*.md` wystąpienia `BRAK DANYCH`. To luki w wiedzy o sklepie.
 4. Jeśli `stan.md` istnieje, przeczytaj sekcje "Zrobione" i "Następny krok".
@@ -72,6 +73,7 @@ Black Week            [X z 7 kroków / jeszcze nie]
 Reklamy Meta          [kampanie i etapy / jeszcze nie]
 Maszyna reklam        [etapy gotowe, np. dziennik i strategia / jeszcze nie]
 Social media          [ruchy gotowe, np. Ruch 01 / jeszcze nie]
+Rentowność            [policzone kwartały, np. III kw. 2026 / w trakcie / jeszcze nie]
 
 Luki w wiedzy o sklepie: [liczba] pól "BRAK DANYCH"
 ```

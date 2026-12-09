@@ -1,5 +1,11 @@
 # Co nowego w asystencie
 
+## 0.1.12
+- **rentowność** (nowość): liczymy razem, ile naprawdę zarabia Twój sklep. Napisz: rentowność. Asystent zada pytania piętro po piętrze: przychód netto, marża I stopnia, marża po kosztach zamówień (CM2), po reklamach (CM3), zysk operacyjny i marża netto.
+- Do tego wskaźniki: średni koszyk, zwroty, konwersja, MER, POAS, ile możesz zapłacić za zamówienie z reklamy (Max CPA), koszt pozyskania klienta (CAC) i wartość klienta (LTV).
+- Na koniec dostajesz arkusz Excel z kwartałem podzielonym na miesiące, wnioski i 3 działania. Pusty arkusz zostaje w folderze na kolejne kwartały.
+- Twoje dane finansowe zostają w plikach na Twoim komputerze. Asystent nigdzie ich nie wysyła i nie prosi o loginy do banku ani księgowości.
+
 ## 0.1.11
 - **maszynareklam** (nowość): warsztat maszyny reklam na Facebooka i Instagrama. Napisz: maszynareklam. Asystent sam sprawdzi, na którym etapie jesteś: gotowość, dziennik warsztatu, generator grafik OpenAI, strategia na 30 dni, podłączenie konta reklamowego.
 - **meta** (zmiana): Twój ekspert Meta Ads zna najlepsze praktyki reklam 2026 i robi grafiki do reklam. Po podłączeniu konta sam czyta wyniki i tworzy kampanie jako wyłączone, zawsze po Twoim OK. Włączasz zawsze Ty.
