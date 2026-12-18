@@ -1,4 +1,4 @@
-# Tryb 2. Frazy: jak klienci szukają Twoich produktów
+# Frazy: jak klienci szukają Twoich produktów
 
 Cel: lista prawdziwych fraz pogrupowana w tematy, a każdy temat przypisany do jednej strony sklepu.
 
@@ -8,20 +8,17 @@ Każda fraza ma źródło. Nie wymyślasz liczby wyszukiwań. Jeśli nie masz da
 
 ## Krok 1. Punkt startu
 
-Z `dane/sklep.md` weź 3–5 najważniejszych kategorii. Zapytaj właściciela, od której zaczynamy (jedna kategoria na jeden przebieg).
+Wybierz sam jedną kategorię według `wyniki/seo/dane.md` (sprzedaż, marża, dostępność, widoczność), a bez tych danych z `dane/sklep.md`. Powiedz, dlaczego ta. Właściciel może wskazać inną.
 
 ## Krok 2. Zbieraj frazy ze źródeł
 
 Dla wybranej kategorii zbierz 20–40 fraz. Przy każdej zapisz źródło.
 
-1. **Podpowiedzi Google** (to, co Google proponuje podczas wpisywania). Pobierz dla nazwy kategorii i jej odmian, także z dopiskami "jak", "jaki", "najlepszy", "czy", "dla", "do", "ranking", "opinie":
-   ```bash
-   curl -s "https://suggestqueries.google.com/complete/search?client=firefox&hl=pl&gl=pl&q=buty%20do%20biegania%20dla"
-   ```
-2. **Search Console** (jeśli są pliki w `dane/gsc/`): frazy, na które sklep już się wyświetla.
+1. **Search Console** (jeśli są pliki): frazy, na które sklep już się wyświetla.
+2. **Podpowiedzi Google** (to, co Google proponuje podczas wpisywania). Sprawdza je właściciel ręcznie, bo Google nie pozwala na automatyczne zapytania. Daj mu 3–5 początków do wpisania ("buty do biegania dla...", "jakie buty do biegania...") i poproś o zrzut ekranu. To źródło dodatkowe, nie wstrzymuje pracy.
 3. **Język klientów**: pytania i słowa z `dane/klienci.md`, opinie, maile.
 4. **Allegro i porównywarki**: jak nazywane są podobne produkty w tytułach ofert (sprawdź 2–3 wyniki).
-5. **Narzędzia właściciela**: jeśli ma eksport z Planera słów kluczowych Google, Senuto, Semstorm, Ahrefs albo innego narzędzia, poproś o plik CSV do `dane/`. Tylko stąd bierzesz liczby wyszukiwań.
+5. **Narzędzia właściciela**: jeśli ma eksport z Planera słów kluczowych Google, Senuto, Semstorm, Ahrefs albo innego narzędzia, poproś o plik CSV do `dane/seo/`. Tylko stąd bierzesz liczby wyszukiwań.
 
 ## Krok 3. Oznacz intencję
 
@@ -64,4 +61,4 @@ Zapisz `wyniki/seo/frazy_[kategoria]_[RRRR-MM-DD].md`:
 
 Kontrola przed zapisem: każda fraza ma źródło, każda ma intencję, żaden temat nie ma dwóch stron, żadna liczba nie pojawiła się bez narzędzia.
 
-Zaproponuj następny krok: tryb 3 dla pierwszej strony z listy "Na teraz".
+Następny krok: `references/strony.md` dla pierwszej strony z listy "Na teraz".

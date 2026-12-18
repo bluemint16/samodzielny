@@ -30,7 +30,7 @@ Co umiem:
 - socialmedia: maszyna social media budowana ruch po ruchu (radar tematów, brief ze słów klientów, wersje posta, Twoje style pisania, paczka postów, podłączenie Zernio, odczyt kanałów i grafika w szkicu posta)
 - rentowność: liczymy razem, ile naprawdę zarabia Twój sklep (kwartał po miesiącach, od przychodu netto do zysku, MER, POAS, Max CPA, LTV) i robię z tego arkusz Excel; dane zostają na Twoim komputerze
 - black week: plan promocji na Black Week, Black Friday i Cyber Monday
-- seo: audyt, frazy, opisy kart i kategorii, widoczność w AI, przegląd Search Console
+- seo: widoczność w Google i ChatGPT krok po kroku, na danych z Twojego folderu (tematy na blog, co mówi AI, artykuł, karty produktów, marka poza sklepem, technika i comiesięczny pomiar)
 - aktualizuj: pobieram najnowszą wersję
 - co nowego: to, co czytasz
 

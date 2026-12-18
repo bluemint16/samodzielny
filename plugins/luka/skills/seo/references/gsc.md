@@ -1,4 +1,4 @@
-# Tryb 5. Przegląd miesiąca z Google Search Console
+# Przegląd miesiąca z Google Search Console
 
 Google Search Console (w skrócie GSC) to darmowe narzędzie Google. Pokazuje, na jakie frazy sklep wyświetla się w Google, ile osób klika i na jakiej pozycji jest strona. Bez tych danych zgadujemy, z nimi decydujemy.
 
@@ -11,24 +11,30 @@ Poprowadź krok po kroku, jedno polecenie naraz:
 4. Po weryfikacji dodaj mapę strony: menu Mapy witryn, wpisz adres mapy (np. `sitemap.xml`).
 5. Dane zaczną się zbierać od tego dnia. Pierwszy sensowny przegląd za około 4 tygodnie.
 
-## Eksport danych (co miesiąc)
+## Eksport
 
-Instrukcja dla właściciela:
-1. Search Console → Skuteczność → Wyniki wyszukiwania.
-2. Ustaw zakres dat: ostatnie 3 miesiące.
-3. Kliknij "Eksportuj" (prawy górny róg) → "Pobierz CSV".
-4. Rozpakuj plik i wrzuć całą zawartość do folderu `dane/gsc/[RRRR-MM]/`.
+Daj właścicielowi tylko te części, których brakuje. Pliki trafiają do `dane/gsc/[RRRR-MM]/`.
 
-Pliki, z których korzystasz: `Zapytania.csv` (frazy), `Strony.csv` (adresy). Nazwy mogą się różnić zależnie od języka konta. Rozpoznaj je po zawartości.
+**A. Obraz ogólny (na start):** Skuteczność → Wyniki wyszukiwania → ostatnie 3 miesiące → Eksportuj → CSV.
+
+**B. Porównanie (co miesiąc):** ten sam raport → zakres dat → Porównaj → ostatnie 28 dni z poprzednim okresem → Eksportuj. Okresy nie mogą się nakładać. Dwa eksporty "ostatnie 3 miesiące" zrobione miesiąc po miesiącu mają wspólne dwa miesiące, więc nie licz z nich spadków. Sklep sezonowy: dodatkowo to samo 28 dni rok wcześniej.
+
+**C. Frazy dla konkretnej strony:** zwykły eksport ma osobno frazy i osobno strony, bez połączenia. Dla 3–5 najważniejszych adresów: zakładka Strony → kliknij adres (pojawi się filtr) → zakładka Zapytania → Eksportuj. Nazwij plik lub folder nazwą strony, np. `strona_bransoletki`.
+
+Pliki rozpoznawaj po zawartości: nazwy zależą od języka konta. Eksport pokazuje najwyżej 1000 wierszy, a Google ukrywa część rzadkich fraz, więc suma fraz nie musi się zgadzać z sumą strony.
 
 ## Analiza
 
-Wczytaj pliki (np. prostym skryptem Python albo czytając CSV). Pokaż wyniki w 4 grupach:
+Wczytaj pliki i policz na nich, nie na oko. Frazę przypisuj do strony tylko na podstawie eksportu C. Nie masz go? Napisz "nie wiem, która strona wyświetla się na tę frazę" i poproś o eksport C dla tego jednego adresu.
 
-1. **Szybkie wygrane**: frazy na pozycjach około 4–20 z dużą liczbą wyświetleń. Strona jest blisko pierwszej strony wyników. Poprawa istniejącej strony (tryb 3) daje tu najszybszy efekt.
+Kolejność zadań ustalaj także według sprzedaży, marży i dostępności z `wyniki/seo/dane.md`: fraza dla produktu, którego nie ma w magazynie, nie jest szybką wygraną.
+
+Pokaż wyniki w 4 grupach:
+
+1. **Szybkie wygrane**: frazy na pozycjach około 4–20 z dużą liczbą wyświetleń. Strona jest blisko pierwszej strony wyników. Poprawa istniejącej strony (`references/strony.md`) daje tu najszybszy efekt.
 2. **Wyświetlenia bez kliknięć**: dużo wyświetleń, bardzo niski CTR (procent osób, które kliknęły). Zwykle tytuł albo opis meta nie przekonuje. Zaproponuj nowe wersje.
-3. **Nowe tematy**: frazy, na które sklep się wyświetla, choć nie ma dla nich dobrej strony. Kandydaci na podkategorię albo poradnik (tryb 2).
-4. **Spadki**: strony, które straciły kliknięcia względem poprzedniego miesiąca (jeśli jest poprzedni eksport w `dane/gsc/`).
+3. **Nowe tematy**: frazy, na które sklep się wyświetla, choć nie ma dla nich dobrej strony. Kandydaci na wpis albo podkategorię (`references/tematy.md`).
+4. **Spadki**: strony, które straciły kliknięcia w eksporcie B. Najpierw sprawdź sezon, dostępność produktu i zmiany z `dziennik-zmian.md`.
 
 ## Kontrola konkurencji własnych stron
 
@@ -49,6 +55,9 @@ Kliknięcia: [ ] (poprzednio [ ]), wyświetlenia: [ ], średnia pozycja: [ ]
 
 ## Tytuły do zmiany
 | Strona | Wyświetlenia | CTR | Nowy tytuł | Nowy opis meta |
+
+## Efekt wcześniejszych zmian (z dziennik-zmian.md)
+| Strona | Co zmieniono | Przed | Po | Wniosek |
 
 ## Nowe tematy
 | Fraza | Czy mamy stronę | Propozycja |

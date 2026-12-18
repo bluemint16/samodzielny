@@ -209,7 +209,7 @@ Gotowe. Znam już Twój sklep.
 
 Co umiem teraz:
 1. Branding: zbudujemy razem tożsamość marki (wyróżnik, ton, wygląd). Napisz: branding
-2. SEO: sprawdzę, jak Twój sklep widzą Google i asystenci AI, i ułożę plan poprawek. Napisz: seo
+2. SEO: dobiorę tematy na blog i poprawię karty produktów, żeby sklep był widoczny w Google i ChatGPT. Napisz: seo
 
 Proponuję zacząć od: [branding albo seo, z jednym zdaniem dlaczego]
 ```

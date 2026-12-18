@@ -1,13 +1,13 @@
-# Tryb 1. Audyt SEO sklepu (Google i AI)
+# Pełny audyt SEO sklepu (Google i AI)
 
 Audyt to wyłącznie odczyt. Niczego nie zmieniasz. Wynik to raport z 5 najważniejszymi poprawkami i instrukcją dla platformy właściciela.
 
 ## Przygotowanie
 
-1. Weź adres sklepu z `stan.md`. Zapytaj tylko o to, czego nie da się odczytać:
+1. Weź adres sklepu z `stan.md`. Zapytaj tylko o to, czego nie ma w `wyniki/seo/dane.md` i czego nie da się odczytać:
    - "Czy masz dostęp do Google Search Console? (tak / nie / nie wiem)"
    - "Czy masz konto w Google Merchant Center (darmowe wyświetlanie produktów w Google)? (tak / nie / nie wiem)"
-2. Wybierz próbkę stron: strona główna, 3 najważniejsze kategorie i 3 najważniejsze produkty (z `dane/sklep.md` albo z menu sklepu).
+2. Wybierz próbkę stron: strona główna, 3 najważniejsze kategorie i 3 najważniejsze produkty (z `wyniki/seo/dane.md`, `dane/sklep.md` albo z menu sklepu). Masz plik z produktami? Sprawdź w nim cały sklep: puste, bardzo krótkie i powtarzające się opisy, brak EAN, brak zdjęć, produkty niedostępne. W raporcie zaznacz, co dotyczy całego sklepu, a co tylko próbki.
 3. Powiedz właścicielowi: "Sprawdzam teraz Twój sklep. Potrwa to kilka minut, nic nie zmieniam."
 
 ## Jak sprawdzać
@@ -108,4 +108,4 @@ Zapisz `wyniki/seo/audyt_[RRRR-MM-DD].md` (po zgodzie):
 
 Pokaż właścicielowi najpierw "W skrócie" i "5 najważniejszych poprawek". Pełną tabelę tylko na prośbę albo w pliku.
 
-Zaproponuj następny tryb: brak danych z Search Console → pomóż podłączyć (instrukcja w `references/gsc.md`, sekcja Podłączenie). Problemy z opisami → tryb 3. Brak poradników i treści pod AI → tryb 4 albo 2.
+Zaproponuj następny tryb: brak danych z Search Console → pomóż podłączyć (instrukcja w `references/gsc.md`, sekcja Podłączenie). Problemy z opisami → `references/strony.md`. Brak poradników i treści pod AI → `references/tematy.md`.

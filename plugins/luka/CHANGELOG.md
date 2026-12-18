@@ -1,5 +1,11 @@
 # Co nowego w asystencie
 
+## 0.1.13
+- **seo** (duża zmiana): jedno polecenie prowadzi przez całą widoczność w Google i ChatGPT. Napisz: seo. Asystent sam rozpozna, na którym kroku jesteś.
+- Najpierw Twoje dane: asystent przegląda folder sklepu i nie pyta o to, co już wie. Gdy brakuje ważnych plików (Search Console, lista produktów, sprzedaż), prosi o nie raz, na starcie, i mówi, skąd je wziąć.
+- Nowe kroki: 10 tematów na blog powiązanych z produktami, analiza tego, co już mówi Google i ChatGPT, gotowy artykuł, karty 3 najważniejszych produktów, marka poza sklepem. Technika jest na końcu.
+- Uczciwy pomiar: te same pytania co miesiąc, każde 3 razy, oraz dziennik zmian, żeby było widać, co zadziałało.
+
 ## 0.1.12
 - **rentowność** (nowość): liczymy razem, ile naprawdę zarabia Twój sklep. Napisz: rentowność. Asystent zada pytania piętro po piętrze: przychód netto, marża I stopnia, marża po kosztach zamówień (CM2), po reklamach (CM3), zysk operacyjny i marża netto.
 - Do tego wskaźniki: średni koszyk, zwroty, konwersja, MER, POAS, ile możesz zapłacić za zamówienie z reklamy (Max CPA), koszt pozyskania klienta (CAC) i wartość klienta (LTV).

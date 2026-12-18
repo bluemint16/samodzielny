@@ -32,7 +32,7 @@ Zapamiętaj zainstalowaną wersję do raportu. Jeśli dostępna jest wyższa, do
 | Branding 5. Doświadczenie | `wyniki/branding/5_doswiadczenie.md` | istnieje |
 | Branding 6. Brand book | `dane/marka.md` i `wyniki/branding/test_opisu.md` | oba istnieją |
 | UVP | pliki w `wyniki/uvp/`; gotowe, gdy jest `dane/uvp.md` | liczba modułów 1–6 |
-| SEO | pliki w `wyniki/seo/` | istnieje którykolwiek |
+| SEO | `wyniki/seo/`: 1 `tematy_*`, 2 `odpowiedzi-ai_*`, 3 `artykuly/*` ze statusem opublikowany, 4 co najmniej 3 karty w `teksty/`, 5 `marka-poza-sklepem.md`, 6 `technika_*` i `ai_pomiar_*` | liczba kroków 1–6; same starsze pliki (`audyt_*`, `frazy_*`) = zaczęte |
 | Black Week | pliki w `wyniki/black-week/` | liczba kroków 1–7 |
 | Reklamy Meta | `wyniki/meta-ads/README.md` | liczba kampanii i ich etapy |
 | Maszyna reklam | `wyniki/maszyna-reklam/dziennik.md` | gotowe etapy (dziennik, strategia, konto), otwarte punkty listy na przerwę |
@@ -68,7 +68,7 @@ Branding              [X z 6 kroków]
   5. Doświadczenie    [✓ / –]
   6. Brand book       [✓ / –]
 UVP                   [X z 6 kroków / gotowe]
-SEO                   [zaczęte / jeszcze nie]
+SEO                   [X z 6 kroków / zaczęte / jeszcze nie]
 Black Week            [X z 7 kroków / jeszcze nie]
 Reklamy Meta          [kampanie i etapy / jeszcze nie]
 Maszyna reklam        [etapy gotowe, np. dziennik i strategia / jeszcze nie]
@@ -89,7 +89,7 @@ Wybierz dokładnie jeden, według kolejności:
 3. Branding w trakcie → "Napisz: branding. Asystent zacznie od kroku [N]: [nazwa], około [15–20] minut."
 4. Brand book jest, ale warunek zadania niespełniony → konkretna poprawka, np. "Dopisz dowód do wyróżnika: napisz branding i poproś o poprawkę kroku 1."
 5. Zadanie domowe zrobione, UVP nie zaczęte lub w trakcie → "Gratulacje, brand book gotowy. Następny krok: uvp. Zamienimy markę w jedną obietnicę: dlaczego klient ma kupić u Ciebie."
-6. UVP gotowe (`dane/uvp.md`) → "Następny krok: seo. Opisy i nagłówki pod Google powstaną wokół Twojego UVP."
+6. UVP gotowe (`dane/uvp.md`) → "Następny krok: seo. Wybierzemy tematy na blog i poprawimy karty produktów pod Google i ChatGPT, wokół Twojego UVP."
 
 Jeśli w `dane/` jest dużo `BRAK DANYCH` (5 i więcej), dodaj jedno zdanie: "Warto uzupełnić wiedzę o sklepie: napisz start i poproś o uzupełnienie braków."
 
